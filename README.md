@@ -26,21 +26,22 @@
 - Menus, itens e habilidades
 - Legendas nos vídeos de abertura e da rota comercial
 
-Três falas da Randalla, na chegada a Baldur's Gate, ainda aparecem em inglês. A correção vem na próxima versão.
+**Novo na versão 1.1:** as falas da Randalla e da Arogazi que ainda estavam em inglês e todas as mensagens do cartão de memória. Se você já usa a 1.0, aplique só o patch 2, por cima dela.
 
 ## Como instalar
 
 1. Extraia o zip e faça uma cópia da sua ISO.
 2. Abra o [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases).
-3. Em **Original file**, escolha a cópia. Em **XDelta patch**, escolha o arquivo `.xdelta`.
+3. Em **Original file**, escolha a cópia. Em **XDelta patch**, escolha `1 - Traducao PT-BR 1.0.xdelta`.
 4. Clique em **Apply patch**.
+5. No mesmo arquivo, aplique também `2 - Correcao 1.1.xdelta`.
 
-MD5 da ISO original americana: `65485379f996e33085eb1389acd7dd11`.
+MD5 da ISO original americana: `65485379f996e33085eb1389acd7dd11`. No final: `b845c30b621042a54660476ff362c505`.
 
 ## O que já foi testado
 
-- **No emulador PCSX2:** o jogo traduzido abre e roda.
-- **Falta:** conferir de novo o arquivo final do patch e jogar tudo até o fim.
+- **No emulador PCSX2:** a versão 1.1 abre, passa pelas mensagens do cartão de memória e pelos menus e entra na primeira fase.
+- **Falta:** jogar tudo até o fim.
 
 Encontrou um erro? [Conte aqui](https://github.com/GuhClemente/Baldurs-Gate-Dark-Alliance-2-PS2-PTBR/issues), de preferência com uma foto da tela.
 
