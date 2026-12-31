@@ -16,6 +16,26 @@
 
 > **O jogo não vem junto.** Você precisa da sua própria cópia: versão americana (USA), sem modificação. Guarde o seu original.
 
+## Qual versão do jogo usar
+
+| | |
+|---|---|
+| **Console** | PlayStation 2. O patch não serve para a versão de PC |
+| **Versão** | **Americana (USA)**, NTSC. A europeia não serve |
+| **Número de série** | `SLUS-20675` |
+| **Formato** | `.iso`, com 2.919.825.408 bytes |
+| **MD5** | `65485379f996e33085eb1389acd7dd11` |
+
+**Como conferir no Windows:** abra o PowerShell pelo menu Iniciar, troque o caminho pelo da sua ISO e aperte Enter.
+
+```powershell
+Get-FileHash -Algorithm MD5 -LiteralPath "C:\Jogos\jogo.iso"
+```
+
+Compare com o MD5 da tabela. Letras maiúsculas ou minúsculas não fazem diferença.
+
+**Não bateu?** É outra versão do jogo ou uma cópia já modificada, e o patch pode dar erro. Se o seu jogo estiver em `.chd`, `.cso` ou `.zip`, transforme de volta em `.iso` antes de conferir.
+
 | ![](imagens/tela1.png) | ![](imagens/tela2.png) |
 |---|---|
 
@@ -38,7 +58,7 @@
 4. Clique em **Apply patch**.
 5. No mesmo arquivo, aplique também `2 - Correcao 1.1.xdelta`.
 
-MD5 da ISO original americana: `65485379f996e33085eb1389acd7dd11`. No final: `b845c30b621042a54660476ff362c505`.
+Para conferir se deu certo, o MD5 da ISO em português, com os dois patches, é `b845c30b621042a54660476ff362c505`.
 
 ## O que já foi testado
 
